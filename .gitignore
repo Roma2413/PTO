@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+x64/
+*.user
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
